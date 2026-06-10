@@ -1,0 +1,83 @@
+.card {
+  position: relative;
+  display: flex;
+  width: 144px;
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: center;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s;
+}
+
+.active {
+  border: 2px solid var(--color-yellow);
+}
+
+.completed {
+  border-color: var(--color-success-30);
+}
+
+.locked {
+  opacity: 0.6;
+}
+
+.emojiWrap {
+  display: flex;
+  width: 64px;
+  height: 64px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  font-size: 30px;
+}
+
+.emojiWrap svg {
+  width: 24px;
+  height: 24px;
+  color: var(--color-text-muted);
+}
+
+.title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+.completedProgress {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-success-bright);
+}
+
+.completedProgress svg {
+  width: 14px;
+  height: 14px;
+}
+
+.progressText {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.lockedText {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

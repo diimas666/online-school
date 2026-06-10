@@ -1,0 +1,11 @@
+.question {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}

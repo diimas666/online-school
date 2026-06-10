@@ -1,0 +1,27 @@
+.english {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.transcription {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.translation {
+  margin-top: 12px;
+  font-size: 18px;
+  color: var(--color-primary);
+}
+
+.level {
+  display: inline-block;
+  margin-top: 16px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-light);
+  padding: 2px 10px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

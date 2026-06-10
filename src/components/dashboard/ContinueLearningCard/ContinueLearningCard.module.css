@@ -1,0 +1,71 @@
+.section {
+  margin-bottom: 32px;
+}
+
+.label {
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.illustration {
+  display: flex;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  background: var(--color-yellow-10);
+  font-size: 60px;
+}
+
+.body {
+  flex: 1;
+}
+
+.lessonMeta {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.lessonTitle {
+  margin-top: 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.progress {
+  margin-top: 16px;
+}
+
+.progressHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.progressLabel {
+  color: var(--color-text-muted);
+}
+
+.progressValue {
+  font-weight: 600;
+  color: var(--color-success-bright);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}

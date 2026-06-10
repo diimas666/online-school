@@ -1,0 +1,69 @@
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconWrap {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+}
+
+.iconWrap svg {
+  width: 24px;
+  height: 24px;
+}
+
+.iconOrange {
+  background: var(--color-orange-10);
+}
+
+.iconOrange svg {
+  color: var(--color-orange);
+}
+
+.iconYellow {
+  background: var(--color-yellow-10);
+}
+
+.iconYellow svg {
+  color: var(--color-yellow);
+}
+
+.iconSuccess {
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.iconPrimary svg {
+  color: var(--color-primary);
+}
+
+.levelBadge {
+  display: flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--color-success-bright);
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.label {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-text);
+}

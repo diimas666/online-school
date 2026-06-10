@@ -1,0 +1,46 @@
+.widget {
+  margin-bottom: 24px;
+}
+
+.title {
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  font-size: 18px;
+}
+
+.itemTitle {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-primary);
+}
